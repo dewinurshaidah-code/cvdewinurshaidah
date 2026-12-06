@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Digital CV - Dewi Nh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDEBAR NAVIGASI -->
+<aside class="sidebar" id="sidebar">
+  <a class="logo" href="#home">Dewi Nurshaidah</a>
+  <nav id="menu">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact Me</a>
+  </nav>
+  <button id="themeBtn" class="theme" type="button">Mode Gelap</button>
+</aside>
+<button class="burger" id="burger" type="button" aria-label="Buka menu">Menu</button>
+
+<main>
+<!-- 1. HOME -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="small">Selamat datang di portofolio digital saya</p>
+    <h1>Halo,saya Dewi Nurshaidah</h1>
+    <p class="typing">Saya seorang <span id="typed"></span><i class="cursor">|</i></p>
+    <p class="lead">Mahasiswa Teknologi Informasi, Universitas Teuku Umar, dengan minat sistem informasi</p>
+    <div class="actions">
+      <a class="btn solid" href="#portfolio">Lihat Portofolio</a>
+      <a class="btn" href="#contact">Hubungi Saya</a>
+      <a class="btn" href="assets/foto.jpg" download>Unduh CV</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="ring">
+      <div class="initial">TA</div>
+      <img src="assets/foto.jpg" alt="Foto Tessa Ayu Maqfirah" onerror="this.remove()">
+    </div>
+  </div>
+  <dl class="strip">
+    <div><dt>NIM</dt><dd>2305903040043</dd></div>
+    <div><dt>Program Studi</dt><dd>Teknologi Informasi</dd></div>
+    <div><dt>Universitas</dt><dd>Universitas Teuku Umar</dd></div>
+  </dl>
+</section>
+
+<!-- 2. ABOUT ME -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <blockquote>Terus belajar pemrograman, pengolahan data, dan desain antarmuka.</blockquote>
+    <div>
+      <p>Saya Dewi Nurshaidah perjalanan saya dimulai di Aceh Selatan, tempat saya menempuh pendidikan dari SD hingga SMK. Setelah itu saya melanjutkan kuliah di Teknologi Informasi, Universitas Teuku Umar. Di sela kuliah, saya menjalani kerja praktik di Dinas Perpustakaan dan Kearsipan Aceh Barat. Pengalaman itu membuat saya semakin yakin ingin terus belajar dan berkembang di bidang teknologi.</p>
+      <ul class="facts">
+        <li><b>Nama</b> Dewi Nurshaidah</li>
+        <li><b>NIM</b> 2305903040043</li>
+        <li><b>Prodi</b> Teknologi Informasi</li>
+        <li><b>Kampus</b> Universitas Teuku Umar</li>
+        <li><b>Domisili</b> Aceh Barat</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3. EDUCATION -->
+<section id="education" class="alt">
+  <h2>Education</h2>
+  <ol class="timeline">
+    <li><span class="yr">2023 – Sekarang</span><h3>S1 Teknologi Informasi</h3><p>Universitas Teuku Umar, Fakultas Teknik</p></li>
+    <li><span class="yr">2020 – 2023</span><h3>SMK Negeri Labuhanhaji Timur</h3><p>Labuhanhaji, Aceh Selatan</p></li>
+    <li><span class="yr">2017 – 2020</span><h3>SMP Negeri 1 Labuhanhaji</h3><p>Labuhanhaji, Aceh Selatan</p></li>
+    <li><span class="yr">2011 – 2017</span><h3>SD Negeri Padang Bakau</h3><p>Labuhanhaji, Aceh Selatan</p></li>
+  </ol>
+</section>
+
+<!-- 4. SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <h3 class="sub">Keterampilan Teknis</h3>
+  <div class="rings" id="rings"></div>
+  <h3 class="sub">Keterampilan Pribadi</h3>
+  <ul class="chips">
+    <li>Cermat</li><li>Tepat waktu</li><li>Suka berkolaborasi</li><li>Pendengar yang baik</li><li>Mudah beradaptasi</li>
+  </ul>
+</section>
+
+<!-- 5. EXPERIENCE & ACHIEVEMENT -->
+<section id="experience" class="alt">
+  <h2>Experience &amp; Achievement</h2>
+  <div class="tabs" id="expTabs">
+    <button type="button" class="on" data-t="exp">Pengalaman</button>
+    <button type="button" data-t="cert">Sertifikat</button>
+  </div>
+  <article class="panel" id="exp">
+    <img src="assets/perpus.png.jpg" alt="Kantor Dinas Perpustakaan dan Kearsipan Aceh Barat" onerror="this.remove()">
+    <div>
+      <span class="yr">2026</span>
+      <h3>Kerja Praktik (KP) di Dinas Perpustakaan dan Kearsipan Aceh Barat</h3>
+    </div>
+    <img src="assets/organisasi.jpg.jpeg" alt="Anggota HIMATIF Universitas Teuku Umar" onerror="this.remove()">
+    <div>
+      <span class="yr">Organisasi</span>
+      <h3>HIMATIF – Himpunan Mahasiswa Teknologi Informasi, Universitas Teuku Umar</h3>
+    </div>
+  </article>
+  <article class="panel" id="cert" hidden>
+   
+</section>
+
+<!-- 6. PORTFOLIO -->
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="tabs" id="filters">
+    <button type="button" class="on" data-f="all">Semua</button>
+    <button type="button" data-f="web">Web</button>
+    <button type="button" data-f="python">Python</button>
+    <button type="button" data-f="desain">Desain</button>
+  </div>
+  <div class="grid" id="works">
+    <button class="work" data-c="web" data-title="Website My Digital CV" data-tech="HTML · CSS · JavaScript" data-desc="Website portofolio pribadi untuk tugas UAS Aplikasi Berbasis Web."><img src="assets/cv.jpg.png" alt="Tampilan website My Digital CV" onerror="this.remove()"><b>Website My Digital CV</b><small>Web</small><span>Website portofolio pribadi untuk tugas UAS Aplikasi Berbasis Web.</span></button>
+    <button class="work" data-c="desain" data-title="Desain UI Figma" data-tech="Figma" data-desc="Rancangan tampilan aplikasi yang dibuat menggunakan Figma, meliputi pemilihan warna, tata letak, dan alur penggunaan."><img src="assets/figma.jpg" alt="Desain UI di Figma" onerror="this.remove()"><b>Desain UI Figma</b><small>Desain</small><span>Rancangan tampilan aplikasi yang dibuat menggunakan Figma, meliputi pemilihan warna, tata letak, dan alur penggunaan.</span></button>
+    <button class="work" data-c="web" data-title="DoShif – Toko Donat Online" data-tech="PHP · MySQL · HTML · CSS · XAMPP" data-desc="Website pemesanan donat Toko Shifa dengan fitur katalog, keranjang, checkout, dan riwayat pesanan, lengkap dengan sistem login pengguna."><img src="assets/doshif.jpg.png" alt="Tampilan website DoShif" onerror="this.remove()"><b>DoShif – Toko Donat Online</b><small>Web</small><span>Website pemesanan donat dengan katalog, keranjang, checkout, dan login pengguna.</span></button>
+    <button class="work" data-c="python" data-title="CalorieNeeds – Kalkulator Kalori" data-tech="Python · Streamlit" data-desc="Aplikasi penghitung kebutuhan kalori harian berdasarkan usia, tinggi, berat badan, jenis kelamin, aktivitas fisik, dan tujuan berat badan."><img src="assets/calori.jpg.jpeg" alt="Tampilan aplikasi CalorieNeeds" onerror="this.remove()"><b>CalorieNeeds – Kalkulator Kalori</b><small>Python</small><span>Aplikasi penghitung kebutuhan kalori harian berdasarkan data diri dan tingkat aktivitas.</span></button>
+  </div>
+</section>
+
+<!-- 7. CONTACT -->
+<section id="contact" class="alt">
+  <h2>Contact Me</h2>
+  <div class="contact">
+    <ul class="facts">
+      <li><b>Email</b> dewinurshaidah@gmail.com</li>
+      <li><b>WhatsApp</b> 085762964119</li>
+      <li><b>Lokasi</b> Labuhanhaji, Aceh Selatan</li>
+      <li><b>Instagram</b> Dewi Nurshaidah</li>
+    </ul>
+    <form id="form" novalidate>
+      <label for="n">Nama</label><input id="n" autocomplete="name">
+      <label for="e">Email</label><input id="e" type="email" autocomplete="email">
+      <label for="m">Pesan</label><textarea id="m" rows="4"></textarea>
+      <button class="btn solid" type="submit">Kirim Pesan</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Dewi Nurshaidah · Teknologi Informasi · Universitas Teuku Umar</footer>
+</main>
+
+<dialog id="dlg"><h3 id="dT"></h3><p class="yr" id="dK"></p><p id="dD"></p><button class="btn solid" id="dX" type="button">Tutup</button></dialog>
+<button id="up" type="button" aria-label="Kembali ke atas">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
